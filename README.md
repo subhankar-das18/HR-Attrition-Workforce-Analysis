@@ -19,7 +19,7 @@ productivity. This project dives deep into HR data to:
 
 ---
 
-## 🎯 Objectives
+## 🎯 Objectives   
 
 - Analyze overall and department-wise attrition rates
 - Explore the impact of demographics on employee turnover
