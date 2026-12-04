@@ -85,7 +85,7 @@ HR-Attrition-Workforce-Analysis/
 - Bar, pie, and line charts for trend reporting
 - Conditional formatting to highlight high-risk groups  
 
-### 🔹 Tableau Dashboard
+### 🔹 Tableau Dashboard  
 - KPI cards: Total Employees | Attrition Count | Attrition Rate
 - Department-wise attrition breakdown
 - Age group and gender attrition filters
